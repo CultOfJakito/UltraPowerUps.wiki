@@ -9,7 +9,8 @@ Create a class which inherits from TimedPowerUp simiarly to this:
 
 Inside your class you are going to have 3 important functions, Start, Update and OnDestroy. These behave the exact same as the unity versions of these functions however the code looks a bit different. Heres an example of the Start and Update function from that NoCooldown power up.
 
-`      protected override void Start()
+```      
+        protected override void Start()
         {
             base.Start();
 
@@ -22,7 +23,7 @@ Inside your class you are going to have 3 important functions, Start, Update and
 
             wc.MaxCharges();
         }
-`
+```
 
 As you can see these functions have the base.Start() or base.Update() function call at the beginning, this just calls the basic stuff required by a power up which is provided by the TimedPowerUp class (The onDestroy class does not require this). This is about everything you need to create a basic power up using UltraPowerUps, the slightly less obvious part is how to register a power up.
 
