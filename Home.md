@@ -9,7 +9,7 @@ Create a class which inherits from TimedPowerUp simiarly to this:
 
 Inside your class you are going to have 3 important functions, Start, Update and OnDestroy. These behave the exact same as the unity versions of these functions however the code looks a bit different. Heres an example of the Start and Update function from that NoCooldown power up.
 
-`.      protected override void Start()
+`      protected override void Start()
         {
             base.Start();
 
