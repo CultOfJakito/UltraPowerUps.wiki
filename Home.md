@@ -32,7 +32,7 @@ As you can see these functions have the base.Start() or base.Update() function c
 
 On load of your plugin (Start or Awake) you need to register your power ups so they can be used through out your mod, it is done in the following format:
 
-`
+```
 PowerUpManager.RegisterPowerUp(
     new PowerUpInfo()
     {
@@ -44,7 +44,7 @@ PowerUpManager.RegisterPowerUp(
         Icon = null
     }
 )
-`
+```
 Your powerup is going to have an ID which is what you'll use to retrieve your power up during gameplay, the behaviour type which is your actual power up script from earlier, the duration for how long the power up is, the color for the power up (eg. the Dual Wield power up is yellow), whether the power up can be used in clash mode and the icon for the power up (the image in the middle of a power up). This is pretty self explanitory
 
 
