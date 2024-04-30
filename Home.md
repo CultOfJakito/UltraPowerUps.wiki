@@ -50,4 +50,4 @@ Your powerup is going to have an ID which is what you'll use to retrieve your po
 
 ## How to Spawn a power up
 
-To spawn your power up you can use the `CreatePowerUpPickUp(string id, Vector3 position)` function which takes in the id of your power up, and the position you want to spawn it at. Simply call this function and it will create a power up which looks identical to the ones already implemented in the base game.
+To spawn your power up you can use the `PowerUpManager.CreatePowerUpPickup(string id, Vector3 position)` function which takes in the id of your power up, and the position you want to spawn it at. Simply call this function and it will create a power up which looks identical to the ones already implemented in the base game.
